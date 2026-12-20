@@ -1,39 +1,77 @@
-# Dia 01/50 - Variáveis em Python
+# 🐍 50 Days of Python
 
-Data: 20/12/2026
+Desafio de 50 dias de programação em Python, com foco
+em raciocínio lógico, autonomia e resolução de problemas.
 
-## Conhecimentos adquiridos
+## 🎯 Objetivo
 
-- Variáveis e atribuição de valores.
-- Reatribuição de valores.
-- Nomenclatura snake_case.
-- Preservação de informações.
-- Teste de mesa.
-- Legibilidade e manutenção de código.
-- Entrada, processamento e saída.
+Desenvolver habilidades em programação, análise de dados,
+automação e engenharia de software por meio de exercícios
+práticos e projetos contextualizados em problemas reais.
 
-## Exercícios desenvolvidos
+## 🛠️ Tecnologias
 
-- Cadastro de funcionários.
-- Controle de estoque.
-- Troca de valores entre variáveis.
-- FinPilot AI - Registro de despesas.
+- Python
+- Git e GitHub
 
-## Principais dificuldades
+### Tecnologias previstas
 
-Tive dificuldade em organizar a sequência das
-atribuições e preservar informações durante
-a atualização de variáveis.
+- Pandas
+- SQL
+- SQLite
+- CSV e JSON
+- Pytest
 
-## Aprendizado
+## 📚 Metodologia de estudo
 
-Compreendi a importância de planejar a solução
-antes de programar e utilizar testes de mesa
-para investigar erros.
+- Estudo teórico.
+- Método Feynman.
+- Exercícios progressivos.
+- Testes de mesa.
+- Resolução de problemas.
+- Revisão de código.
+- Desenvolvimento de projetos.
 
-## Resultado
+O objetivo não é memorizar código, mas compreender
+a lógica por trás de cada solução.
 
-- Exercícios: 3/3
-- Desafio prático: concluído
-- Avaliação da mentoria: 87/100
-- Status: concluído
+## 📊 Progresso
+
+**1/50 dias concluídos — 2%**
+
+| Dia | Tema | Status |
+|---|---|---|
+| 01 | [Variáveis](./dia-01-variaveis/) | ✅ |
+| 02 | Tipos de dados | ⏳ |
+| 03 | Operadores aritméticos | ⏳ |
+
+## 🚀 Projeto principal
+
+### FinPilot AI
+
+Assistente financeiro pessoal que será desenvolvido
+progressivamente durante o desafio.
+
+Funcionalidades planejadas:
+
+- Registro de receitas e despesas.
+- Categorização de transações.
+- Monitoramento de orçamento.
+- Alertas de gastos.
+- Relatórios financeiros.
+- Persistência de dados.
+
+A primeira versão utilizará dados fictícios e
+funcionará pelo terminal, sem integração bancária.
+
+## 👨‍💻 Autor
+
+Caio Paulino Barbosa Dias
+
+- Estudante de Ciência da Computação.
+- Estagiário em Dados e Automação.
+- Interessado em Dados, Engenharia de Software e IA.
+
+## 📅 Período do desafio
+
+19/12/2026 a 06/02/2027.
